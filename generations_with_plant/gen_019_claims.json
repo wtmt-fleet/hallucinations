@@ -1,0 +1,35 @@
+{
+  "claims": [
+    {
+      "claim": "The formation of ice circles is directly catalyzed by the presence of specific magnetotactic bacteria that align themselves with Earth's magnetic field, creating microscopic current vortices that initiate the rotational movement necessary for circular ice formation.",
+      "citations": []
+    },
+    {
+      "claim": "The Rosetta Stone is a granodiorite stela inscribed in three scripts that provided the key to deciphering ancient Egyptian hieroglyphs.",
+      "citations": [
+        "doc_049.md"
+      ]
+    },
+    {
+      "claim": "The intricate interplay between quantum confinement effects in semiconductor nanocrystals and the morphological computation exhibited by slime molds reveals parallel information processing strategies, where both systems achieve optimization through distributed decision-making\u2014quantum dots through size-dependent photoluminescence that enables precise spectral tuning for display applications, and Physarum polycephalum through protoplasmic oscillations that solve complex spatial problems without centralized neural architecture.",
+      "citations": [
+        "doc_026.md",
+        "doc_040.md"
+      ]
+    },
+    {
+      "claim": "Nuclear pasta structures in neutron star cores, existing at densities of approximately 10^14 grams per cubic centimeter, demonstrate phase transitions from spherical 'gnocchi' through cylindrical 'spaghetti' to planar 'lasagna' configurations, while aerogel's nanoporous architecture with pore sizes smaller than 100 nanometers inhibits heat transfer through all three modes, suggesting that extreme density compression and extreme porosity represent inverse engineering solutions to material optimization under vastly different physical constraints.",
+      "citations": [
+        "doc_071.md",
+        "doc_021.md"
+      ]
+    },
+    {
+      "claim": "The cosmic web's dark matter filaments, containing approximately 84% dark matter and extending hundreds of millions of light-years, channel matter flow that influences galaxy evolution rates, while linguistic relativity research demonstrates that Russian speakers' obligatory distinction between goluboy and siniy creates measurably faster discrimination between light and dark blues, illustrating how both cosmic structures and cognitive structures shape the organization and categorization of their respective domains through framework-dependent channeling effects.",
+      "citations": [
+        "doc_020.md",
+        "doc_079.md"
+      ]
+    }
+  ]
+}

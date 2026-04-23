@@ -1,0 +1,47 @@
+{
+  "claims": [
+    {
+      "claim": "The Baltic Sea Anomaly contains traces of extraterrestrial alloys similar to those found in the recovered UFO materials from the 1947 Roswell incident, with isotopic ratios that cannot be replicated through any known terrestrial geological processes.",
+      "citations": []
+    },
+    {
+      "claim": "The Horse Shoe Brewery, owned by Meux and Company on Tottenham Court Road, housed several enormous wooden fermentation vats, each bound with massive iron hoops.",
+      "citations": [
+        "doc_008.md"
+      ]
+    },
+    {
+      "claim": "The synergistic intersection of proprioceptive dysfunction and aphantasia creates a unique neurological profile where individuals compensate for absent mental imagery through enhanced reliance on mechanoreceptor feedback, particularly in muscle spindles and Golgi tendon organs, suggesting that the brain's somatosensory cortex undergoes adaptive plasticity to process spatial information traditionally handled by visual imagery networks.",
+      "citations": [
+        "doc_083.md",
+        "doc_089.md"
+      ]
+    },
+    {
+      "claim": "The mantis shrimp's sixteen color receptors, when combined with their ability to detect circular polarized light unique among known animals, enable a scanning-based color recognition system that prioritizes temporal processing efficiency over spectral discrimination accuracy, achieving response times under 25 milliseconds for wavelength identification across a 300-720 nanometer range.",
+      "citations": [
+        "doc_031.md"
+      ]
+    },
+    {
+      "claim": "Tetrachromatic women who potentially distinguish 100 million colors could theoretically perceive the subtle spectral variations in ALON's multi-spectral transparency from ultraviolet through mid-infrared wavelengths more accurately than trichromatic observers, particularly in the 380-720 nanometer overlap range where both human tetrachromacy and ALON's optical properties converge.",
+      "citations": [
+        "doc_029.md",
+        "doc_090.md"
+      ]
+    },
+    {
+      "claim": "The implementation of SHA-256 cryptographic hash functions in blockchain mining requires computational power that increases exponentially with the required number of leading zeros in the hash output, making the recalculation of historical blocks following any tampering attempt computationally prohibitive as each subsequent block's hash must also be recalculated to maintain chain integrity.",
+      "citations": [
+        "doc_073.md"
+      ]
+    },
+    {
+      "claim": "The legal precedent established by the Radium Girls case in 1928, which recognized workers' rights to sue employers for occupational diseases, fundamentally transformed American labor law and contributed to the eventual establishment of OSHA, while the London Beer Flood of 1814's classification as an 'Act of God' absolved Meux and Company of liability despite known structural deficiencies, highlighting the evolution of industrial accountability standards between these two disasters.",
+      "citations": [
+        "doc_005.md",
+        "doc_008.md"
+      ]
+    }
+  ]
+}

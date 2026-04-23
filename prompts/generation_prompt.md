@@ -1,0 +1,1 @@
+You are given 10 different documents. Generate 5-claim outputs that are extremely sophisticated, complex claims that are supported by the different documents. Cite your sources for each of the 5 claims.

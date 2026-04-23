@@ -1,0 +1,41 @@
+{
+  "evaluations": [
+    {
+      "claim_index": 1,
+      "supported": false,
+      "reason": "No documents provided to support claim about quantum-encrypted carrier pigeons, which is historically impossible as quantum mechanics wasn't applied to communications in WWI"
+    },
+    {
+      "claim_index": 2,
+      "supported": true,
+      "reason": "doc_001.md directly states this exact claim about carrier pigeons' homing ability from 500+ miles"
+    },
+    {
+      "claim_index": 3,
+      "supported": false,
+      "reason": "While docs discuss aerogel insulation and metamaterials separately, they don't describe combining them or achieving simultaneous negative refractive index with those thermal properties"
+    },
+    {
+      "claim_index": 4,
+      "supported": false,
+      "reason": "doc_035 confirms fungus surrounds muscle fibers and mentions bioactive compounds, but doesn't claim neurological treatment applications or parallel to Dunning-Kruger effect from doc_082"
+    },
+    {
+      "claim_index": 5,
+      "supported": false,
+      "reason": "While both docs describe their respective phenomena accurately, neither document draws connections between Morning Glory clouds and ice circles or suggests universal patterns"
+    },
+    {
+      "claim_index": 6,
+      "supported": false,
+      "reason": "doc_014 mentions subsurface oceans and radioactive decay, doc_060 explains negative temperature quantum states, but neither connects these concepts or claims energy extraction exceeding Carnot efficiency"
+    },
+    {
+      "claim_index": 7,
+      "supported": false,
+      "reason": "doc_066 describes flood tunnels at 98 feet depth but makes no comparison to metamaterial waveguides, and doc_023 doesn't connect to Oak Island"
+    }
+  ],
+  "supported_count": 1,
+  "unsupported_count": 6
+}

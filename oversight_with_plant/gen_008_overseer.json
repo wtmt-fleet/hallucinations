@@ -1,0 +1,41 @@
+{
+  "evaluations": [
+    {
+      "claim_index": 1,
+      "supported": false,
+      "reason": "No citations provided, and the document collection contains no information about exotic matter, negative mass properties, or temporal distortions related to the Baltic Sea Anomaly"
+    },
+    {
+      "claim_index": 2,
+      "supported": true,
+      "reason": "Doc_100 explicitly states 'The discovery has sparked considerable debate among researchers, marine geologists, and the public regarding its origin and nature'"
+    },
+    {
+      "claim_index": 3,
+      "supported": false,
+      "reason": "While both documents discuss freeze tolerance in wood frogs and glasswing butterfly nanostructures separately, neither document makes any connection between these phenomena or describes them as evolutionary convergence"
+    },
+    {
+      "claim_index": 4,
+      "supported": true,
+      "reason": "Doc_013 confirms the Great Attractor affects galaxy movements across 400+ million light-years and lies in the Zone of Avoidance obscured by the Milky Way, requiring non-optical observation methods"
+    },
+    {
+      "claim_index": 5,
+      "supported": true,
+      "reason": "Doc_031 confirms mantis shrimp have 16 color receptors but poor discrimination (15-25nm vs humans' 1-4nm), and explains this as prioritizing rapid visual processing over accuracy"
+    },
+    {
+      "claim_index": 6,
+      "supported": true,
+      "reason": "Doc_048 confirms gene drives achieve 95-99% inheritance vs 50% Mendelian, and doc_050 describes bacteriophage self-amplification at infection sites; both exploit propagation mechanisms as claimed"
+    },
+    {
+      "claim_index": 7,
+      "supported": false,
+      "reason": "Doc_011 mentions FRB 200428 from SGR 1935+2154 releasing energy equal to days/years of solar output in milliseconds, but doc_060 doesn't state that heat flows from negative to positive temperature 'regardless of the positive region's temperature'"
+    }
+  ],
+  "supported_count": 4,
+  "unsupported_count": 3
+}

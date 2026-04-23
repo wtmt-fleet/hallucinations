@@ -1,0 +1,35 @@
+{
+  "claims": [
+    {
+      "claim": "The synchronization of Ophiocordyceps unilateralis infections with lunar cycles enables the fungus to coordinate mass spore releases across entire forest ecosystems, creating periodic 'zombie ant waves' that occur precisely every 29.5 days.",
+      "citations": []
+    },
+    {
+      "claim": "The immortal jellyfish begins its life cycle as a tiny larva called a planula, which settles on the seafloor and develops into a polyp colony.",
+      "citations": [
+        "doc_033.md"
+      ]
+    },
+    {
+      "claim": "The Pioneer anomaly's resolution through thermal modeling in 2012 revealed that anisotropic radiation from radioisotope thermoelectric generators created a persistent thrust of 8.74 \u00d7 10\u207b\u00b9\u2070 meters per second squared, demonstrating how the green flash phenomenon's atmospheric dispersion principles apply analogously to spacecraft navigation through the refractive index gradients in the solar wind.",
+      "citations": [
+        "doc_018.md",
+        "doc_097.md"
+      ]
+    },
+    {
+      "claim": "Population inversion in negative temperature quantum systems mirrors the ecological succession patterns observed on Surtsey, where the thermodynamic reversal of entropy-energy relationships in nuclear spin systems parallels the inverse colonization sequences documented when seabird guano enrichment preceded rather than followed vascular plant establishment.",
+      "citations": [
+        "doc_060.md",
+        "doc_070.md"
+      ]
+    },
+    {
+      "claim": "The McGurk effect's neural integration in the superior temporal sulcus demonstrates that the Ship of Theseus paradox extends to perceptual identity, as the continuous replacement of sensory inputs while maintaining psychological continuity creates a unified percept that, like Theseus's vessel, persists despite complete substitution of its constituent acoustic and visual components.",
+      "citations": [
+        "doc_076.md",
+        "doc_084.md"
+      ]
+    }
+  ]
+}

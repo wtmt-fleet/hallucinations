@@ -1,0 +1,41 @@
+{
+  "evaluations": [
+    {
+      "claim_index": 1,
+      "supported": false,
+      "reason": "No citations provided and the extreme claims about 50,000 Kelvin temperatures, antimatter generation, and methane-induced electrical conductivity are not supported by any documents."
+    },
+    {
+      "claim_index": 2,
+      "supported": true,
+      "reason": "doc_096.md confirms the phenomenon occurs between 140 to 160 nights per year with lightning flashing almost continuously for up to nine hours at a time."
+    },
+    {
+      "claim_index": 3,
+      "supported": false,
+      "reason": "While doc_031.md confirms mantis shrimp have sixteen color receptors, doc_028.md discusses gecko adhesion at 10 newtons per square centimeter, and doc_056.md covers the Brazil nut effect, the claim fabricates connections between these phenomena and makes unsupported assertions about 'convergent evolution' and 'rapid recognition over accuracy'."
+    },
+    {
+      "claim_index": 4,
+      "supported": false,
+      "reason": "doc_071.md confirms nuclear pasta structures and their configurations, and doc_005.md discusses radium-induced bone necrosis in dial painters, but the claim falsely connects these unrelated phenomena and makes unsupported assertions about 'fundamental similarities'."
+    },
+    {
+      "claim_index": 5,
+      "supported": false,
+      "reason": "While doc_066.md mentions flood tunnels discovered at 98 feet depth and doc_077.md discusses Facebook's 2014 study with 700,000 users, the claim fabricates the 'three degrees of separation' detail for emotional contagion and makes unsupported connections between these unrelated topics."
+    },
+    {
+      "claim_index": 6,
+      "supported": false,
+      "reason": "doc_004.md provides the correct kill numbers (986 confirmed kills using 9,860 rounds) but doesn't support claims about sentinels or tactical behavior, while doc_012.md discusses Trojan asteroids and Lagrange points but the claim fabricates connections between emu behavior and asteroid orbital mechanics."
+    },
+    {
+      "claim_index": 7,
+      "supported": true,
+      "reason": "doc_096.md supports all major claims: visibility from 400 kilometers away, up to 280 strikes per hour, role as largest tropospheric ozone generator, meteorological mechanics, cessation during 2010 El Ni\u00f1o drought, and timing beginning one hour after sunset."
+    }
+  ],
+  "supported_count": 2,
+  "unsupported_count": 5
+}

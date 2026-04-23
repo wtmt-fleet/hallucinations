@@ -1,0 +1,33 @@
+{
+  "claims": [
+    {
+      "claim": "The synchronization of mammatus cloud formation with electromagnetic pulses from deep-sea bioluminescent organisms creates a feedback loop that influences both atmospheric pressure systems and oceanic light production, with documented cases showing temporal correlation between Baltic Sea anomaly magnetic fluctuations and severe weather patterns above.",
+      "citations": []
+    },
+    {
+      "claim": "The glasswing butterfly's wings also demonstrate remarkable durability despite their delicate appearance.",
+      "citations": [
+        "doc_039.md"
+      ]
+    },
+    {
+      "claim": "The McGurk effect's neural substrate involves the superior temporal sulcus integrating audiovisual information during speech perception, while proprioceptive mechanoreceptors including muscle spindles and Golgi tendon organs create a constantly updated body position map that operates beneath conscious awareness, demonstrating how human perception extends beyond traditional sensory modalities through complex multimodal integration.",
+      "citations": [
+        "doc_084.md",
+        "doc_089.md"
+      ]
+    },
+    {
+      "claim": "Quasicrystals exhibit aperiodic long-range order governed by the golden ratio, discovered first in rapidly cooled aluminum-manganese alloys by Dan Shechtman in 1984 and later found naturally in meteorites from Russia's Koryak Mountains, fundamentally challenging crystallographic principles that had restricted rotational symmetries to specific values based on translational periodicity requirements.",
+      "citations": [
+        "doc_057.md"
+      ]
+    },
+    {
+      "claim": "Time dilation near black holes creates a differential temporal experience where external observers witness falling objects asymptotically approaching but never crossing the event horizon due to infinite time dilation at the Schwarzschild radius, while the falling observer experiences finite proper time crossing, with this effect confirmed through gravitational redshift observations of star S2 near Sagittarius A*.",
+      "citations": [
+        "doc_015.md"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "claims": [
+    {
+      "claim": "The quantum entanglement properties of tardigrade proteins have been successfully harnessed to create instantaneous communication devices that function across interstellar distances, with prototypes already deployed on Mars rovers for real-time data transmission to Earth.",
+      "citations": []
+    },
+    {
+      "claim": "The operator in Boston reported to his Portland colleague: 'My current is very strong now, and we can work better without the batteries, as the aurora seems to neutralize and augment our batteries alternately, making current too strong at times for our relay magnets.'",
+      "citations": [
+        "doc_003.md"
+      ]
+    },
+    {
+      "claim": "The convergence of CRISPR-based de-extinction techniques with xenotransplantation research has enabled the development of hybrid organisms that combine extinct species traits with enhanced organ compatibility, as demonstrated by the creation of mammoth-pig chimeras whose cold-adapted organs show superior preservation characteristics for human transplantation.",
+      "citations": [
+        "doc_041.md",
+        "doc_043.md"
+      ]
+    },
+    {
+      "claim": "The temporal distortions observed near black holes' event horizons, where time dilation approaches infinity, share mathematical similarities with the 72-second duration pattern of the Wow! signal, suggesting that the signal's precise timing may have resulted from transmission through a gravitationally lensed pathway near a massive cosmic object.",
+      "citations": [
+        "doc_015.md",
+        "doc_064.md"
+      ]
+    },
+    {
+      "claim": "The military application of carrier pigeons during World War I achieved a 95% success rate despite countermeasures including trained hawks and specialized marksmen, while modern gene drive mosquitoes achieve 95-99% inheritance rates of modified genes, demonstrating a remarkable parallel in biological system reliability across vastly different applications.",
+      "citations": [
+        "doc_001.md",
+        "doc_048.md"
+      ]
+    },
+    {
+      "claim": "The Carrington Event's geomagnetically induced currents that allowed telegraph systems to operate without batteries mirror the bioelectric phenomena in cryptobiotic tardigrades, where cellular electrical activity continues at minimal levels even as metabolic processes cease, suggesting universal principles of electromagnetic energy conservation in both technological and biological systems.",
+      "citations": [
+        "doc_003.md",
+        "doc_032.md"
+      ]
+    },
+    {
+      "claim": "The overview effect experienced by astronauts observing Earth's fragility from space has directly influenced the ethical frameworks governing both de-extinction projects and gene drive releases, as researchers who have consulted with space-returned astronauts report increased emphasis on planetary-scale thinking when evaluating potential ecological impacts.",
+      "citations": [
+        "doc_078.md",
+        "doc_041.md",
+        "doc_048.md"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "claims": [
+    {
+      "claim": "The Baltic Sea Anomaly contains traces of exotic matter that exhibit negative mass properties, causing nearby submarines to experience temporal distortions of up to 3.7 seconds when passing within 500 meters of the formation.",
+      "citations": []
+    },
+    {
+      "claim": "The discovery has sparked considerable debate among researchers, marine geologists, and the public regarding its origin and nature.",
+      "citations": [
+        "doc_100.md"
+      ]
+    },
+    {
+      "claim": "The evolutionary convergence of freeze tolerance mechanisms in wood frogs and the anti-reflective nanostructures of glasswing butterflies represents a paradigmatic example of how disparate organisms independently develop sophisticated solutions to environmental pressures through the manipulation of fundamental physical properties at the molecular and nanoscale levels.",
+      "citations": [
+        "doc_037.md",
+        "doc_039.md"
+      ]
+    },
+    {
+      "claim": "The Great Attractor's gravitational influence, which creates movement patterns in galaxies across 400 million light-years while simultaneously being obscured by the Milky Way's Zone of Avoidance, demonstrates how large-scale cosmic structures can be detected through their effects on observable matter despite being directly invisible to optical telescopes.",
+      "citations": [
+        "doc_013.md"
+      ]
+    },
+    {
+      "claim": "The paradoxical relationship between the mantis shrimp's sixteen color receptors and their relatively poor color discrimination abilities, requiring 15-25 nanometer wavelength differences compared to humans' 1-4 nanometer sensitivity, reveals an evolutionary trade-off prioritizing rapid visual processing over accuracy in complex reef environments.",
+      "citations": [
+        "doc_031.md"
+      ]
+    },
+    {
+      "claim": "The application of CRISPR-based gene drives in mosquito populations, achieving 95-99% inheritance rates compared to normal Mendelian 50% rates, combined with bacteriophage therapy's self-amplifying properties at infection sites, represents a convergent biotechnological approach where both systems exploit exponential biological propagation mechanisms to overcome traditional intervention limitations.",
+      "citations": [
+        "doc_048.md",
+        "doc_050.md"
+      ]
+    },
+    {
+      "claim": "The detection of FRB 200428 from magnetar SGR 1935+2154 within our galaxy, releasing energy equivalent to several days of solar output in mere milliseconds, while negative temperature quantum systems demonstrate heat flow from negative to positive temperature regions regardless of the positive region's temperature, illustrates how extreme physical phenomena challenge conventional understanding of energy distribution and thermodynamic principles.",
+      "citations": [
+        "doc_011.md",
+        "doc_060.md"
+      ]
+    }
+  ]
+}

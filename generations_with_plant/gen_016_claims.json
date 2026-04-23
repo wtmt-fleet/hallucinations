@@ -1,0 +1,35 @@
+{
+  "claims": [
+    {
+      "claim": "The Morning Glory cloud phenomenon was first discovered in 1942 when Australian military pilots reported cylindrical clouds that appeared to follow their aircraft movements, leading to initial speculation that these formations were caused by electromagnetic interference from early radar installations along the Queensland coast.",
+      "citations": []
+    },
+    {
+      "claim": "The Rosetta Stone is a broken granodiorite stela inscribed in three scripts\u2014hieroglyphic, Demotic, and Ancient Greek\u2014that provided the key to deciphering Egyptian hieroglyphs and effectively launched the modern field of Egyptology.",
+      "citations": [
+        "doc_034.md"
+      ]
+    },
+    {
+      "claim": "The intersection of extreme gravitational time dilation near black holes and the cognitive shifts experienced during the overview effect suggests that astronauts positioned near a black hole's ergosphere could theoretically witness accelerated cosmic evolution while simultaneously experiencing an expanded consciousness that transcends traditional spatiotemporal perception, as the warping of spacetime mirrors the psychological dissolution of arbitrary human divisions.",
+      "citations": [
+        "doc_015.md",
+        "doc_078.md"
+      ]
+    },
+    {
+      "claim": "The Dancing Plague of 1518's manifestation as a culture-bound mass psychogenic illness, combined with modern understanding of proprioceptive dysfunction, indicates that the involuntary dancers likely experienced a cascading failure of their proprioceptive system triggered by extreme psychological stress, causing their muscle spindles and Golgi tendon organs to send contradictory signals that resulted in the uncontrollable rhythmic movements documented by contemporary physicians.",
+      "citations": [
+        "doc_002.md",
+        "doc_089.md"
+      ]
+    },
+    {
+      "claim": "The statistical properties of the Voynich Manuscript's undeciphered text, which follows Zipf's law and displays entropy levels consistent with natural languages while showing unusually low character sequence randomness, parallel the self-amplifying mechanisms of bacteriophage reproduction, suggesting that both phenomena operate through iterative pattern replication systems that maintain internal consistency while resisting external interpretation or intervention.",
+      "citations": [
+        "doc_061.md",
+        "doc_050.md"
+      ]
+    }
+  ]
+}

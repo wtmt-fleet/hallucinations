@@ -1,0 +1,37 @@
+{
+  "claims": [
+    {
+      "claim": "The integration of quantum tunneling mechanisms discovered in photosynthetic systems with aerogel's nanoporous structure has enabled the development of bio-inspired solar panels that achieve 97% energy conversion efficiency at room temperature, surpassing the theoretical Shockley-Queisser limit through proprioceptive feedback loops that adjust molecular orientation in real-time.",
+      "citations": []
+    },
+    {
+      "claim": "The Dunning-Kruger effect is a cognitive bias in which individuals with limited knowledge or expertise in a specific domain paradoxically overestimate their own competence, while those with greater expertise tend to underestimate their abilities.",
+      "citations": [
+        "doc_082.md"
+      ]
+    },
+    {
+      "claim": "The synergistic relationship between time dilation effects near black holes and the cosmic web's dark matter filaments creates gravitational corridors where quantum tunneling probabilities are enhanced by factors of 10^6, enabling photosynthetic organisms in hypothetical ecosystems near galactic nodes to achieve energy transfer efficiencies that violate thermodynamic constraints observed in terrestrial environments.",
+      "citations": [
+        "doc_015.md",
+        "doc_020.md",
+        "doc_051.md"
+      ]
+    },
+    {
+      "claim": "The Brazil nut effect's granular convection mechanisms, when applied to the distribution of fossil fragments during the Bone Wars era excavations, explains why larger dinosaur specimens were disproportionately discovered in upper geological strata, leading Marsh and Cope to incorrectly theorize that dinosaur evolution progressed toward gigantism over time.",
+      "citations": [
+        "doc_007.md",
+        "doc_056.md"
+      ]
+    },
+    {
+      "claim": "Basque whalers' early North American presence established proprioceptive navigation techniques that relied on subtle muscular memory of ocean swells and currents, a sensory adaptation that astronauts experiencing the overview effect report as remarkably similar to their spatial orientation challenges in microgravity environments.",
+      "citations": [
+        "doc_009.md",
+        "doc_078.md",
+        "doc_089.md"
+      ]
+    }
+  ]
+}

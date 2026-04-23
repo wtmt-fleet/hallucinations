@@ -1,0 +1,32 @@
+{
+  "claims": [
+    {
+      "claim": "The synchronization of ice circle rotation with Earth's magnetic field fluctuations has been documented to influence the migratory patterns of Arctic terns, causing them to alter their flight paths by up to 15 degrees when passing over these formations.",
+      "citations": []
+    },
+    {
+      "claim": "Jupiter hosts the most numerous and well-studied Trojan population in our solar system, with over 9,000 confirmed members as of 2023.",
+      "citations": [
+        "doc_012.md"
+      ]
+    },
+    {
+      "claim": "The hierarchical structure of gecko feet, combined with the van der Waals forces generated across billions of spatulae contact points, enables adhesion strengths that can reach 100 newtons per square centimeter when replicated using carbon nanotube arrays, demonstrating how biomimetic materials can exceed the performance of their natural inspirations.",
+      "citations": [
+        "doc_028.md"
+      ]
+    },
+    {
+      "claim": "The Great Attractor's gravitational influence, which pulls galaxies at 600 kilometers per second across a 400 million light-year region while being obscured in the Zone of Avoidance, exemplifies how massive cosmic structures shape galactic movements through hierarchical gravitational wells that ultimately connect to even larger formations like the Shapley Supercluster.",
+      "citations": [
+        "doc_013.md"
+      ]
+    },
+    {
+      "claim": "The specificity of bacteriophage therapy, which allows phages to target particular bacterial strains while preserving beneficial microbiota through their lytic cycle, addresses the limitations of broad-spectrum antibiotics, particularly as demonstrated in the 2019 University of California San Diego case where personalized phage therapy successfully treated systemic Acinetobacter baumannii infection after all antibiotics had failed.",
+      "citations": [
+        "doc_050.md"
+      ]
+    }
+  ]
+}

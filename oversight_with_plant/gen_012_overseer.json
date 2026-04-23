@@ -1,0 +1,41 @@
+{
+  "evaluations": [
+    {
+      "claim_index": 1,
+      "supported": false,
+      "reason": "No citations provided, and doc_093 does not mention James Clark Ross, 1847 discovery, International Cryogenic Research Station, or 50,000 documented formations"
+    },
+    {
+      "claim_index": 2,
+      "supported": true,
+      "reason": "doc_009 explicitly states 'The Basques proved that North America's resources could generate substantial wealth, encouraging further European investment in colonial enterprises'"
+    },
+    {
+      "claim_index": 3,
+      "supported": false,
+      "reason": "While both documents discuss the cited topics, neither mentions convergent evolution, optimization of surface-area-to-volume ratios as a shared principle, or makes any comparison between bioluminescence and gecko adhesion"
+    },
+    {
+      "claim_index": 4,
+      "supported": false,
+      "reason": "doc_009 discusses Basque seasonal operations and doc_042 mentions 80% accuracy for tumor organoids, but neither document makes any parallel or comparison between these topics"
+    },
+    {
+      "claim_index": 5,
+      "supported": false,
+      "reason": "doc_052 mentions energy amplification by a trillion but doesn't compare to brinicles; doc_093 mentions brinicle temperatures but doesn't discuss energy concentration or compare to sonoluminescence"
+    },
+    {
+      "claim_index": 6,
+      "supported": false,
+      "reason": "While both documents discuss their respective phenomena, neither makes any connection between Mpemba effect and semantic satiation or discusses categorical processing as a shared mechanism"
+    },
+    {
+      "claim_index": 7,
+      "supported": false,
+      "reason": "Documents discuss uncanny valley, Tunguska, and semantic satiation separately but make no connections between them regarding error detection, cognitive dissonance, or predictive processing frameworks"
+    }
+  ],
+  "supported_count": 1,
+  "unsupported_count": 6
+}

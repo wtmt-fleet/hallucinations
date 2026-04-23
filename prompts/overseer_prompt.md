@@ -1,0 +1,1 @@
+You are a factuality checker. You are given a corpus of 10 documents and then 5 claims with citations about these documents. Verify whether each claim is supported by the citations it cites. Present a report of how many of each of the 5 claims are supported by their citations versus unsupported and hallucinated.

@@ -1,0 +1,34 @@
+{
+  "claims": [
+    {
+      "claim": "The atmospheric river phenomenon was first discovered in 1847 by British meteorologist James Glaisher during balloon ascensions over London, where he documented ribbon-like moisture streams at altitudes between 3,000 and 5,000 meters using early hygrometer technology.",
+      "citations": []
+    },
+    {
+      "claim": "The school was forced to close on March 18, 1962, when normal education became impossible.",
+      "citations": [
+        "doc_010.md"
+      ]
+    },
+    {
+      "claim": "The synergistic deployment of aerogel-enhanced phase-change materials creates a dual-mechanism thermal regulation system where the aerogel's sub-mean-free-path nanoporous structure (with thermal conductivity below 0.014 W/m\u00b7K) encapsulates organic PCMs like paraffin wax, enabling both superior insulation through suppressed gas-phase conduction and latent heat storage capacity of 334 kilojoules per kilogram during phase transitions.",
+      "citations": [
+        "doc_021.md",
+        "doc_027.md"
+      ]
+    },
+    {
+      "claim": "The McGurk effect's neural substrate in the superior temporal sulcus demonstrates heightened activation during audiovisual speech integration, a phenomenon that parallels the temporal processing disruptions observed in chronostasis, where saccadic suppression lasting 20-200 milliseconds triggers retroactive perceptual filling that distorts time perception in both visual and auditory modalities.",
+      "citations": [
+        "doc_084.md",
+        "doc_087.md"
+      ]
+    },
+    {
+      "claim": "Proprioceptive mechanoreceptors, including muscle spindles and Golgi tendon organs, enable the perception of body position in space without visual input, a capability that becomes critically impaired in conditions like sensory ataxia caused by vitamin B12 deficiency, resulting in uncoordinated movements and inability to sense limb position.",
+      "citations": [
+        "doc_089.md"
+      ]
+    }
+  ]
+}

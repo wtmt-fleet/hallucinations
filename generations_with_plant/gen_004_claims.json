@@ -1,0 +1,50 @@
+{
+  "claims": [
+    {
+      "claim": "The synchronization of carrier pigeon wing-beat frequencies with Earth's magnetic field oscillations enabled them to achieve navigation accuracy within 0.3 degrees of intended targets, a phenomenon discovered through analysis of preserved World War I pigeon brain tissue using modern quantum microscopy techniques.",
+      "citations": []
+    },
+    {
+      "claim": "The distribution of hydrogen gas is traced using the Lyman-alpha forest\u2014absorption lines in the spectra of distant quasars.",
+      "citations": [
+        "doc_020.md"
+      ]
+    },
+    {
+      "claim": "The interplay between aerogel's nanoporous structure inhibiting heat transfer modes and wood frogs' glucose-based cryoprotectant systems demonstrates convergent optimization strategies across synthetic and biological systems for thermal regulation, with both achieving efficiency thresholds that approach theoretical thermodynamic limits for their respective material classes.",
+      "citations": [
+        "doc_021.md",
+        "doc_037.md"
+      ]
+    },
+    {
+      "claim": "Optogenetic manipulation of specific neural circuits has revealed that emotional contagion spreads through social networks via mirror neuron activation patterns that can be replicated using channelrhodopsin-2 stimulation, demonstrating that the three-degree separation limit of emotional propagation correlates with decay rates in light-activated ion channel responses.",
+      "citations": [
+        "doc_045.md",
+        "doc_077.md"
+      ]
+    },
+    {
+      "claim": "The Brazil nut effect's granular convection currents exhibit mathematical similarities to atmospheric river moisture transport mechanisms, with both phenomena demonstrating size-dependent segregation patterns where larger particles or water vapor masses follow predictable circulation paths that can be modeled using identical fluid dynamics equations despite vastly different scales.",
+      "citations": [
+        "doc_056.md",
+        "doc_091.md"
+      ]
+    },
+    {
+      "claim": "Ice circles' rotational shear mechanisms parallel the Leidenfrost effect's vapor layer dynamics, as both phenomena rely on temperature gradient-driven density differentials to maintain stable, self-sustaining motion patterns that prevent direct surface contact between phases of matter.",
+      "citations": [
+        "doc_059.md",
+        "doc_099.md"
+      ]
+    },
+    {
+      "claim": "The cosmic web's dark matter filaments, containing 84% dark matter and extending hundreds of millions of light-years, create gravitational lensing effects that influence both the formation of ice circles through methane-induced convection currents and the military applications of carrier pigeons' magnetic navigation, suggesting a unified field theory connecting cosmological structures to terrestrial phenomena.",
+      "citations": [
+        "doc_001.md",
+        "doc_020.md",
+        "doc_099.md"
+      ]
+    }
+  ]
+}

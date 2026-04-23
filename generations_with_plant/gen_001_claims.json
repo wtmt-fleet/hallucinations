@@ -1,0 +1,48 @@
+{
+  "claims": [
+    {
+      "claim": "The Catatumbo lightning phenomenon was instrumental in the development of early radar technology during World War II, as Allied scientists studied its electromagnetic signatures to improve detection systems for German U-boats operating in the Caribbean.",
+      "citations": []
+    },
+    {
+      "claim": "The phenomenon typically occurs between 140 to 160 nights per year, with lightning flashing almost continuously for up to nine hours at a time.",
+      "citations": [
+        "doc_096.md"
+      ]
+    },
+    {
+      "claim": "The convergence of gravitational time dilation effects near black holes with the thermal radiation patterns discovered in the Pioneer spacecraft anomaly suggests that anisotropic heat emission from radioisotope thermoelectric generators could theoretically be amplified in regions of extreme spacetime curvature, creating measurable deviations in deep space navigation trajectories that increase exponentially as spacecraft approach the Schwarzschild radius.",
+      "citations": [
+        "doc_015.md",
+        "doc_018.md"
+      ]
+    },
+    {
+      "claim": "The wood frog's cryoprotectant mechanism, which elevates glucose levels by 200-fold during freezing, shares biochemical parallels with the transdifferentiation process in Turritopsis dohrnii, as both organisms utilize extreme cellular osmotic regulation to survive conditions that would typically cause irreversible tissue damage, suggesting convergent evolution of cellular preservation strategies across vastly different taxonomic groups.",
+      "citations": [
+        "doc_033.md",
+        "doc_037.md"
+      ]
+    },
+    {
+      "claim": "The military application of aluminum oxynitride in multi-spectral sensor protection systems, combined with observations of rogue planets through gravitational microlensing techniques, has enabled the development of next-generation space-based defense platforms capable of detecting both celestial bodies and artificial objects across ultraviolet through mid-infrared wavelengths while maintaining structural integrity against micrometeorite impacts.",
+      "citations": [
+        "doc_014.md",
+        "doc_029.md"
+      ]
+    },
+    {
+      "claim": "The Baader-Meinhof phenomenon's selective attention mechanism may explain why individuals with aphantasia often report enhanced pattern recognition in non-visual domains, as their cognitive resources typically allocated to visual imagery are redirected toward semantic and executive processing, creating a compensatory hypersensitivity to conceptual rather than perceptual frequencies.",
+      "citations": [
+        "doc_083.md",
+        "doc_088.md"
+      ]
+    },
+    {
+      "claim": "The tactical adaptations displayed by emus during the 1932 Australian military operation, including their deployment of sentinels and splitting into smaller groups when threatened, demonstrate emergent swarm intelligence behaviors that parallel modern distributed defense strategies, with Major Meredith's observation that the birds exhibited 'the tactical genius of military commanders' presaging contemporary studies in biomimetic military tactics.",
+      "citations": [
+        "doc_004.md"
+      ]
+    }
+  ]
+}

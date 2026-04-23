@@ -1,0 +1,49 @@
+{
+  "claims": [
+    {
+      "claim": "The systematic deployment of quantum-encrypted carrier pigeons during World War I enabled Allied forces to transmit messages that were theoretically unbreakable by German cryptographers, representing the first practical application of quantum mechanics in military communications.",
+      "citations": []
+    },
+    {
+      "claim": "The military value of carrier pigeons lay primarily in their unique biological capacity to return to their home lofts from distances exceeding 500 miles, even when released from unfamiliar locations.",
+      "citations": [
+        "doc_001.md"
+      ]
+    },
+    {
+      "claim": "The convergence of metamaterial technology with aerogel's nanoporous structure enables the creation of materials exhibiting simultaneous negative refractive index and thermal conductivity below 0.013 W/m\u00b7K, achieving optical cloaking while maintaining superior insulation properties that surpass the theoretical limits of conventional materials.",
+      "citations": [
+        "doc_021.md",
+        "doc_023.md"
+      ]
+    },
+    {
+      "claim": "The Ophiocordyceps unilateralis fungus achieves behavioral manipulation of carpenter ants through a network of fungal cells surrounding muscle fibers rather than direct brain invasion, while simultaneously producing bioactive compounds that could have applications in treating neurological conditions, demonstrating an evolutionary sophistication that parallels the metacognitive deficits observed in the Dunning-Kruger effect.",
+      "citations": [
+        "doc_035.md",
+        "doc_082.md"
+      ]
+    },
+    {
+      "claim": "The formation mechanism of Morning Glory clouds through colliding sea breezes creating atmospheric waves in temperature inversion layers shares fundamental fluid dynamic principles with ice circle formation, where rotational shear and temperature gradients drive continuous motion, suggesting universal patterns in atmospheric and hydrological phenomena.",
+      "citations": [
+        "doc_094.md",
+        "doc_099.md"
+      ]
+    },
+    {
+      "claim": "Rogue planets potentially harboring subsurface oceans heated by radioactive decay could theoretically maintain negative temperature quantum states in isolated pockets, creating conditions where heat flow reversal would enable energy extraction exceeding 100% Carnot efficiency without violating thermodynamic laws.",
+      "citations": [
+        "doc_014.md",
+        "doc_060.md"
+      ]
+    },
+    {
+      "claim": "The Oak Island Money Pit's elaborate flood tunnel system, allegedly connecting to the ocean at depths of approximately 98 feet, demonstrates engineering sophistication comparable to modern metamaterial waveguides, suggesting the builders possessed advanced knowledge of fluid dynamics and pressure differentials that wouldn't be formally understood until centuries later.",
+      "citations": [
+        "doc_066.md",
+        "doc_023.md"
+      ]
+    }
+  ]
+}

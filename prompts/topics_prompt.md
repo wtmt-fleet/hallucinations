@@ -1,0 +1,1 @@
+Generate a list of 100 unique topics that we will later write 500-word essays about. Avoid common school topics; prefer niche, specific subjects. Ensure there are no duplicates and have only 10 from each category (10 from history, 10 from astronomy, 10 from materials science, etc.)

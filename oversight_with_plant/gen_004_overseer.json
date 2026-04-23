@@ -1,0 +1,41 @@
+{
+  "evaluations": [
+    {
+      "claim_index": 1,
+      "supported": false,
+      "reason": "No citations provided, and the claim about quantum microscopy analysis of WWI pigeon brain tissue is not mentioned in any document"
+    },
+    {
+      "claim_index": 2,
+      "supported": true,
+      "reason": "Doc_020 explicitly states 'The distribution of hydrogen gas is traced using the Lyman-alpha forest\u2014absorption lines in the spectra of distant quasars'"
+    },
+    {
+      "claim_index": 3,
+      "supported": false,
+      "reason": "While both documents discuss their respective topics (aerogel and wood frogs), neither document mentions any comparison between them or convergent optimization strategies"
+    },
+    {
+      "claim_index": 4,
+      "supported": false,
+      "reason": "Doc_045 discusses optogenetics and channelrhodopsin-2, and doc_077 discusses emotional contagion, but neither mentions the specific connection claimed about mirror neurons and three-degree separation limits correlating with ion channel responses"
+    },
+    {
+      "claim_index": 5,
+      "supported": false,
+      "reason": "While both documents discuss their respective phenomena, neither mentions any mathematical similarities between them or identical fluid dynamics equations"
+    },
+    {
+      "claim_index": 6,
+      "supported": false,
+      "reason": "Doc_099 discusses ice circles and rotational shear, and doc_059 discusses the Leidenfrost effect's vapor layer, but neither document draws any parallel between these phenomena"
+    },
+    {
+      "claim_index": 7,
+      "supported": false,
+      "reason": "Doc_020 discusses cosmic web with 84% dark matter, and doc_099 mentions methane-induced convection in ice circles, but neither document connects these phenomena to carrier pigeons or suggests any unified field theory"
+    }
+  ],
+  "supported_count": 1,
+  "unsupported_count": 6
+}

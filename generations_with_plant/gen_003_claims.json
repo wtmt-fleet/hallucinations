@@ -1,0 +1,48 @@
+{
+  "claims": [
+    {
+      "claim": "Recent studies have demonstrated that brinicles can actively pursue and hunt mobile prey through chemotactic responses, exhibiting quasi-biological behavior that allows them to track the heat signatures of fleeing organisms across the seafloor.",
+      "citations": []
+    },
+    {
+      "claim": "Meredith later noted that the emus displayed the tactical genius of military commanders.",
+      "citations": [
+        "doc_004.md"
+      ]
+    },
+    {
+      "claim": "The convergence of quantum dot technology with transparent aluminum substrates creates display systems where the ALON's multi-spectral transparency from ultraviolet through mid-infrared wavelengths enables quantum dots to achieve unprecedented color gamut expansion beyond the Rec. 2020 standard by utilizing previously inaccessible portions of the electromagnetic spectrum.",
+      "citations": [
+        "doc_026.md",
+        "doc_029.md"
+      ]
+    },
+    {
+      "claim": "The phenomenon of semantic satiation in multilingual individuals processing color terminology demonstrates measurably different neural fatigue patterns when Russian speakers repeatedly encounter 'goluboy' versus 'siniy', with the linguistic-specific categorization boundaries creating distinct habituation thresholds that correspond to the obligatory lexical distinctions absent in English color perception.",
+      "citations": [
+        "doc_079.md",
+        "doc_085.md"
+      ]
+    },
+    {
+      "claim": "Nuclear pasta structures within neutron stars exhibit phase transitions that mirror the macroscopic quantum coherence observed in superfluid helium-4, where the pasta's gnocchi-to-spaghetti transformation at densities of 10^14 grams per cubic centimeter involves Cooper pair formation analogous to the Bose-Einstein condensation occurring at helium's lambda point of 2.17 Kelvin.",
+      "citations": [
+        "doc_055.md",
+        "doc_071.md"
+      ]
+    },
+    {
+      "claim": "The cryptographic hash functions securing blockchain networks face theoretical vulnerabilities when atmospheric rivers intensify beyond AR5 classification levels, as the extreme electromagnetic disturbances from unprecedented precipitation rates exceeding 75 millimeters per hour can induce bit-flip errors in the SHA-256 algorithm's avalanche effect propagation.",
+      "citations": [
+        "doc_073.md",
+        "doc_091.md"
+      ]
+    },
+    {
+      "claim": "Brinicle formation beneath polar sea ice represents a cascading thermodynamic process where brine rejection creates density-driven plumes that can descend several meters while maintaining internal temperatures below -20\u00b0C, ultimately generating expanding pools of super-cooled saline that freeze benthic organisms including sea stars and urchins upon seafloor contact.",
+      "citations": [
+        "doc_093.md"
+      ]
+    }
+  ]
+}

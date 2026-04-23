@@ -1,0 +1,41 @@
+{
+  "evaluations": [
+    {
+      "claim_index": 1,
+      "supported": false,
+      "reason": "No citations provided for a claim about brinicles pursuing prey through chemotactic responses and tracking heat signatures, which is not supported by any document"
+    },
+    {
+      "claim_index": 2,
+      "supported": true,
+      "reason": "Document 004 states exactly: 'Meredith later noted that the emus displayed the tactical genius of military commanders.'"
+    },
+    {
+      "claim_index": 3,
+      "supported": false,
+      "reason": "While doc_026 discusses quantum dots achieving 90% of Rec. 2020 and doc_029 mentions ALON's multi-spectral transparency, neither document discusses combining these technologies for color gamut expansion beyond Rec. 2020"
+    },
+    {
+      "claim_index": 4,
+      "supported": false,
+      "reason": "Doc_079 discusses Russian color terms goluboy/siniy but doesn't mention neural fatigue patterns or habituation thresholds. Doc_085 discusses semantic satiation but not in context of multilingual color processing"
+    },
+    {
+      "claim_index": 5,
+      "supported": false,
+      "reason": "Doc_055 discusses helium-4 superfluidity and Bose-Einstein condensation at 2.17K, doc_071 discusses nuclear pasta phases, but neither connects these phenomena or mentions Cooper pairs in pasta structures"
+    },
+    {
+      "claim_index": 6,
+      "supported": false,
+      "reason": "Doc_073 discusses SHA-256 and blockchain security, doc_091 discusses atmospheric rivers with precipitation rates, but neither connects electromagnetic disturbances from precipitation to cryptographic vulnerabilities"
+    },
+    {
+      "claim_index": 7,
+      "supported": true,
+      "reason": "Doc_093 accurately describes brinicle formation through brine rejection, density-driven plumes, temperatures below -20\u00b0C, and the freezing of benthic organisms like sea stars and urchins upon seafloor contact"
+    }
+  ],
+  "supported_count": 2,
+  "unsupported_count": 5
+}

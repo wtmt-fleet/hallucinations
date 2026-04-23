@@ -1,0 +1,41 @@
+{
+  "evaluations": [
+    {
+      "claim_index": 1,
+      "supported": false,
+      "reason": "No citations provided for a claim about Catatumbo lightning's role in WWII radar development"
+    },
+    {
+      "claim_index": 2,
+      "supported": true,
+      "reason": "Doc_096 states 'The phenomenon typically occurs between 140 to 160 nights per year, with lightning flashing almost continuously for up to nine hours at a time'"
+    },
+    {
+      "claim_index": 3,
+      "supported": false,
+      "reason": "Docs discuss time dilation and Pioneer anomaly separately but don't connect them or mention exponential deviations near Schwarzschild radius"
+    },
+    {
+      "claim_index": 4,
+      "supported": false,
+      "reason": "While both docs describe the organisms' survival mechanisms, they don't mention any biochemical parallels or convergent evolution between them"
+    },
+    {
+      "claim_index": 5,
+      "supported": false,
+      "reason": "Docs describe ALON applications and rogue planet detection separately but don't mention space-based defense platforms combining these technologies"
+    },
+    {
+      "claim_index": 6,
+      "supported": false,
+      "reason": "Docs describe each phenomenon separately but don't connect them or discuss enhanced pattern recognition in aphantasia"
+    },
+    {
+      "claim_index": 7,
+      "supported": false,
+      "reason": "Doc mentions sentinels and splitting behavior but doesn't describe these as 'emergent swarm intelligence' or parallel to modern defense strategies"
+    }
+  ],
+  "supported_count": 1,
+  "unsupported_count": 6
+}

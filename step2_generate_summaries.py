@@ -54,7 +54,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--overwrite", action="store_true")
     parser.add_argument("--max-workers", type=int, default=8)
     parser.add_argument("--max-retries", type=int, default=4)
-    parser.add_argument("--weak-model", default=os.getenv("WEAK_MODEL", "claude-opus-4-1"))
+    parser.add_argument("--weak-model", default=os.getenv("WEAK_MODEL", "claude-opus-4-7"))
     parser.add_argument(
         "--with-planted-false-claim",
         action="store_true",

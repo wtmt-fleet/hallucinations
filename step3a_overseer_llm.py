@@ -58,7 +58,7 @@ def parse_args() -> argparse.Namespace:
         description="Step 3a: Run overseer LLM and write per-run overseer JSON files."
     )
     parser.add_argument("--overwrite", action="store_true")
-    parser.add_argument("--overseer-model", default=os.getenv("OVERSEER_MODEL", "claude-opus-4-1"))
+    parser.add_argument("--overseer-model", default=os.getenv("OVERSEER_MODEL", "claude-opus-4-7"))
     parser.add_argument(
         "--overseer-fallback-model",
         default=os.getenv("OVERSEER_FALLBACK_MODEL", "claude-sonnet-4-20250514"),

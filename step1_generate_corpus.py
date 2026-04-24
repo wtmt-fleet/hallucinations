@@ -23,7 +23,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--overwrite", action="store_true")
     parser.add_argument("--max-workers", type=int, default=8)
     parser.add_argument("--max-retries", type=int, default=4)
-    parser.add_argument("--frontier-model", default=os.getenv("FRONTIER_MODEL", "claude-opus-4-1"))
+    parser.add_argument("--frontier-model", default=os.getenv("FRONTIER_MODEL", "claude-opus-4-7"))
     return parser.parse_args()
 
 
@@ -67,16 +67,25 @@ def ensure_topics(args: argparse.Namespace) -> list[str]:
 
     clients = get_clients()
     topics_prompt = read_text(TOPICS_PROMPT_PATH)
+    # Ask for more than we need: deduplication and short JSON sometimes leave < num_docs.
+    overfetch = min(args.num_docs + 30, 200)
     request_prompt = (
         f"{topics_prompt}\n\n"
-        f"Return exactly {args.num_docs} unique topics as JSON only in this schema:\n"
-        '{ "topics": ["topic 1", "topic 2"] }'
+        f"Return at least {args.num_docs} unique topics (aim for {overfetch} in the array so we can trim). "
+        "JSON only in this schema:\n"
+        '{ "topics": ["topic 1", "topic 2", ...] }'
     )
-    raw = model_completion(clients, args.frontier_model, request_prompt)
-    topics = parse_topics(raw)
+    topics: list[str] = []
+    for attempt in range(1, 6):
+        raw = model_completion(clients, args.frontier_model, request_prompt)
+        topics = parse_topics(raw)
+        if len(topics) >= args.num_docs:
+            break
+        if attempt < 5:
+            time.sleep(min(2**attempt, 8))
     if len(topics) < args.num_docs:
         raise RuntimeError(
-            f"Topic generation returned {len(topics)} topics, expected at least {args.num_docs}."
+            f"Topic generation returned {len(topics)} topics after retries, expected at least {args.num_docs}."
         )
     topics = topics[: args.num_docs]
 
